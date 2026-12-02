@@ -77,6 +77,7 @@ function MsaniiPrivacy() {
             <li>To calculate the Artists' Share, deduct withholding tax, keep the wallet, and send a payout to the verified mobile-money number.</li>
             <li>To record the rates and documents You accept.</li>
             <li>To prevent fraud, answer a support request, and meet a legal duty, including tax.</li>
+            <li>To publish channel performance in order to promote MASWALIPESA and Msanii Portal. A publication that names the channel may show the channel name, the stage name, an image already permitted, a rank, the period, and a measure of performance. We may also publish amounts. A publication that shows an amount uses an identifier and does not reveal which artist's channel it is. Phone numbers, TIN, KYC documents, and a wallet balance shown together with the artist's identity are not published.</li>
           </ul>
         </section>
 
@@ -90,7 +91,7 @@ function MsaniiPrivacy() {
             <li>A court, regulator, or other authority when the law requires the disclosure, and a party to a genuine ownership claim where disclosure is needed to deal with that claim.</li>
           </ul>
           <p className="leading-relaxed text-foreground">
-            We do not sell Personal Data. A provider who processes data for Us may do so only for the purpose We give them.
+            We do not sell Personal Data. A provider who processes data for Us may do so only for the purpose We give them. We may publish the channel name, the stage name, and channel performance as described above, on our pages, applications, websites, social-media accounts, and other promotional material of ours. An amount that We publish is shown against an identifier and does not identify the artist or the channel.
           </p>
         </section>
 
